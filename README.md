@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Jakarta House Price Prediction
 
 Comparison of Multiple Linear Regression,
@@ -18,3 +19,7 @@ Jakarta House Price Dataset - Kaggle
 ## Dashboard
 
 Streamlit
+=======
+# jakarta-house-price-prediction
+Skripsi
+>>>>>>> 173bc4b7266e66964e3ea6a859e762fa62d5e6a2
