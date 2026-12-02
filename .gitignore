@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset mentah
+data/raw/*.csv
+
+# Model hasil training
+models/*.joblib
+models/*.pkl
+
+# File MacBook
+.DS_Store
