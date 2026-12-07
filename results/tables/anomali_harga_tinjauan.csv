@@ -1,0 +1,80 @@
+index,price,district,city,bed_rooms,bath_rooms,carport,land_area,building_area
+1013,22000000,Pantai Indah Kapuk 2,Jakarta Utara,4,4,2,90.0,127.0
+1014,15000000,Pantai Indah Kapuk 2,Jakarta Utara,4,5,1,45.0,110.0
+3290,3800000,Golf Island,Jakarta Utara,3,3,0,90.0,100.0
+3291,4900000,Cibubur,Jakarta Timur,4,2,1,395.0,63.0
+3292,2300000,Sunter,Jakarta Utara,3,2,2,50.0,80.0
+3293,28000000,Fatmawati,Jakarta Selatan,6,6,3,702.0,231.0
+3294,12500000,Kemang,Jakarta Selatan,4,4,4,379.0,124.0
+3295,7100000,Tomang,Jakarta Barat,4,2,1,306.0,315.0
+3296,2200000,Kota Wisata,Jakarta Timur,5,4,1,160.0,200.0
+3297,53900000,Permata Hijau,Jakarta Selatan,6,8,5,1200.0,1050.0
+3298,22000000,Kuningan,Jakarta Selatan,0,0,0,2400.0,1233.0
+3299,6850000,Pondok Kelapa,Jakarta Timur,5,3,2,595.0,238.0
+3745,1850000,Metland Menteng,Jakarta Timur,2,2,2,96.0,100.0
+215,139000000000,Kemang,Jakarta Selatan,5,5,4,6350.0,800.0
+578,370000000000,Kebagusan,Jakarta Selatan,4,3,2,17714.0,6800.0
+641,120000000000,Pondok Indah,Jakarta Selatan,4,5,4,1025.0,2100.0
+736,235000000000,Pondok Indah,Jakarta Selatan,13,9,10,4190.0,1840.0
+838,900000000000,Pondok Indah,Jakarta Selatan,15,10,10,10847.0,4850.0
+964,165000000000,Menteng,Jakarta Pusat,1,1,1,2033.0,500.0
+1162,120000000000,Menteng,Jakarta Pusat,5,3,0,1115.0,2389.0
+1217,150000000000,Kalibata,Jakarta Selatan,1,1,31,15331.0,15331.0
+1236,170000000000,Pondok Indah,Jakarta Selatan,6,6,20,2835.0,1400.0
+1479,115000000000,Menteng,Jakarta Pusat,9,8,4,1100.0,1800.0
+1811,172000000000,Kebayoran Baru,Jakarta Selatan,5,3,8,1715.0,500.0
+1874,160000000000,Kuningan,Jakarta Selatan,10,12,10,1779.0,2000.0
+1974,180000000000,Kebayoran Baru,Jakarta Selatan,5,5,6,1358.0,800.0
+2201,125000000000,Menteng,Jakarta Pusat,4,4,12,786.0,240.0
+2279,150000000000,Mega Kuningan,Jakarta Selatan,0,0,0,1800.0,800.0
+2463,170000000000,Wahid Hasyim,Jakarta Pusat,2,2,3,2106.0,600.0
+2553,190000000000,Kebayoran Baru,Jakarta Selatan,5,5,0,1358.0,730.0
+2584,120000000000,Pondok Indah,Jakarta Selatan,7,7,6,1270.0,2100.0
+2626,116000000000,Kebayoran Baru,Jakarta Selatan,10,10,2,1476.0,710.0
+2777,160000000000,Kebayoran Baru,Jakarta Selatan,5,5,0,900.0,1280.0
+2790,102000000000,Kebayoran Baru,Jakarta Selatan,5,5,10,1206.0,2000.0
+2833,120000000000,Kebayoran Baru,Jakarta Selatan,0,0,0,1000.0,500.0
+2834,102000000000,Kebayoran Baru,Jakarta Selatan,0,0,0,1200.0,700.0
+3015,125000000000,Menteng,Jakarta Pusat,5,0,0,1050.0,800.0
+3017,160000000000,Kebayoran Baru,Jakarta Selatan,4,0,0,1285.0,700.0
+3309,110000000000,Menteng,Jakarta Pusat,5,7,4,1100.0,920.0
+3483,140000000000,Menteng,Jakarta Pusat,5,5,11,1405.0,1000.0
+3485,165000000000,Kebayoran Baru,Jakarta Selatan,6,6,6,1090.0,800.0
+3532,150000000000,Permata Hijau,Jakarta Selatan,14,14,20,2610.0,1250.0
+3593,245000000000,Jagakarsa,Jakarta Selatan,4,4,2,97.0,180.0
+3640,120000000000,Pondok Indah,Jakarta Selatan,9,7,6,1280.0,2100.0
+3959,140000000000,Menteng,Jakarta Pusat,5,5,6,1405.0,1200.0
+4302,165000000000,Kebayoran Baru,Jakarta Selatan,6,6,6,1090.0,800.0
+4436,337000000000,Lenteng Agung,Jakarta Selatan,30,20,8,16057.0,3000.0
+4450,190000000000,Pondok Indah,Jakarta Selatan,6,6,0,1620.0,1250.0
+4670,175000000000,Kemang,Jakarta Selatan,10,10,0,9915.0,3000.0
+4675,120000000000,Kebayoran Baru,Jakarta Selatan,7,5,0,885.0,1000.0
+4687,120000000000,Pondok Indah,Jakarta Selatan,9,8,6,1280.0,2100.0
+4699,120000000000,Pondok Indah,Jakarta Selatan,7,5,6,1280.0,2100.0
+4718,125000000000,Kebayoran Baru,Jakarta Selatan,4,4,4,1429.0,3800.0
+5417,370000000000,TB Simatupang,Jakarta Selatan,30,45,5,16791.0,10000.0
+5525,120000000000,Pondok Indah,Jakarta Selatan,7,7,6,1280.0,2100.0
+5553,107000000000,Menteng,Jakarta Pusat,0,5,0,900.0,1500.0
+5936,122000000000,Sultan Agung,Jakarta Selatan,2,2,1,32.0,62.0
+6097,170000000000,Pondok Indah,Jakarta Selatan,6,5,10,2800.0,1450.0
+6290,265000000000,Pondok Indah,Jakarta Selatan,6,5,10,4260.0,2500.0
+6672,250000000000,Pondok Indah,Jakarta Selatan,6,6,10,4189.0,1841.0
+6743,170000000000,Menteng,Jakarta Pusat,4,4,0,1382.0,800.0
+6837,130000000000,Senayan,Jakarta Selatan,5,5,0,1633.0,1200.0
+7437,127000000000,SCBD,Jakarta Selatan,10,7,5,1420.0,800.0
+7491,165000000000,Kebayoran Baru,Jakarta Selatan,6,6,6,1090.0,800.0
+7756,127000000000,SCBD,Jakarta Selatan,10,7,0,1420.0,800.0
+8186,130000000000,Kuningan,Jakarta Selatan,5,4,2,1845.0,882.0
+8231,170000000000,Pondok Indah,Jakarta Selatan,3,3,8,2647.0,800.0
+8392,169000000000,Gambir,Jakarta Pusat,7,5,0,288.0,288.0
+8567,135000000000,Menteng,Jakarta Pusat,0,0,0,1230.0,648.0
+8702,150000000000,Kebayoran Baru,Jakarta Selatan,6,7,6,1220.0,670.0
+8711,170000000000,Menteng,Jakarta Pusat,5,6,0,1220.0,800.0
+8918,160000000000,Senopati,Jakarta Selatan,5,5,5,1285.0,800.0
+8928,150000000000,Senopati,Jakarta Selatan,4,4,2,1715.0,700.0
+9222,135000000000,Menteng,Jakarta Pusat,5,6,10,1050.0,1500.0
+9227,163000000000,Kebayoran Baru,Jakarta Selatan,6,4,0,1715.0,500.0
+9260,179000000000,Senen,Jakarta Pusat,2,2,2,51.0,78.0
+9433,165000000000,Senopati,Jakarta Selatan,6,6,5,1090.0,670.0
+9495,138000000000,Menteng,Jakarta Pusat,6,7,3,1225.0,800.0
+9958,135000000000,Menteng,Jakarta Pusat,5,5,10,1050.0,1500.0

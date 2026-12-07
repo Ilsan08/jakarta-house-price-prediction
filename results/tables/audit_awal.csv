@@ -1,0 +1,7 @@
+Pemeriksaan,Jumlah
+Baris awal,10000
+Missing value total,8
+Duplikat seluruh 9 kolom,0
+Profil berulang tanpa index (lebihnya),526
+Harga < Rp100 juta,13
+Harga > Rp100 miliar,66
